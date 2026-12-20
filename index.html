@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="نشان‌کال؛ جست‌وجوی شفاف اطلاعات عمومی شماره‌های کسب‌وکار در ایران">
+  <title>نشان‌کال | جست‌وجوی شماره</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="نشان‌کال، صفحه اصلی">
+      <span class="brand-mark">ن</span>
+      <span>نشان‌کال</span>
+    </a>
+    <nav aria-label="ناوبری اصلی">
+      <a href="#how">راهنما</a>
+      <a href="#privacy">حریم خصوصی</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> جست‌وجوی اطلاعات عمومی شماره‌ها</div>
+      <h1>تماس ناشناس؟<br><span>با آگاهی پاسخ بده.</span></h1>
+      <p class="hero-copy">شماره‌های عمومی کسب‌وکارها و خدمات را جست‌وجو کن. نشان‌کال با شفافیت و احترام به حریم خصوصی طراحی شده است.</p>
+
+      <form class="search-panel" id="search-form">
+        <label class="sr-only" for="phone-number">شماره تلفن</label>
+        <input id="phone-number" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="مثلاً 02112345678" maxlength="15" required>
+        <button type="submit">جست‌وجو <span aria-hidden="true">←</span></button>
+      </form>
+      <p class="search-hint">فعلاً نسخه نمایشی است؛ نتایج از داده‌های نمونه و عمومی نمایش داده می‌شوند.</p>
+      <section id="result" class="result" aria-live="polite" hidden></section>
+    </section>
+
+    <section class="trust-grid" id="how">
+      <article class="trust-card">
+        <span class="card-icon">⌕</span>
+        <h2>جست‌وجوی ساده</h2>
+        <p>شماره را وارد کن تا در داده‌های نمونه کسب‌وکارها جست‌وجو شود.</p>
+      </article>
+      <article class="trust-card">
+        <span class="card-icon">◇</span>
+        <h2>شفافیت اطلاعات</h2>
+        <p>نتیجه‌ی نمایشی با برچسب نمونه مشخص می‌شود و ادعای شناسایی قطعی ندارد.</p>
+      </article>
+      <article class="trust-card" id="privacy">
+        <span class="card-icon">♡</span>
+        <h2>حریم خصوصی</h2>
+        <p>اطلاعات خصوصی اشخاص بدون رضایت آن‌ها منتشر یا فهرست نمی‌شود.</p>
+      </article>
+    </section>
+
+    <section class="notice">
+      <strong>توجه:</strong>
+      <span>این نسخه هنوز به پایگاه داده یا سرویس مخابراتی متصل نیست. شماره‌های شخصی را برای شناسایی افراد وارد نکنید.</span>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> نشان‌کال</span>
+    <span>ساخته‌شده با تمرکز بر شفافیت و حریم خصوصی</span>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
